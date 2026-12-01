@@ -3,7 +3,7 @@
     "title": "AI and Innovation Job Scout",
     "focus": "AI and innovation roles in Singapore for business graduates",
     "schedule": "Every day at 6:07 AM, Singapore time",
-    "updated_at": "2026-12-01T06:08:47+08:00",
+    "updated_at": "2026-12-02T06:09:02+08:00",
     "card": {
       "job": "Find new AI and innovation job posts in Singapore each morning and list them here",
       "trigger": "Schedule: every day at 6:07 AM, Singapore time",
@@ -13,6 +13,21 @@
     }
   },
   "jobs": [
+    {
+      "id": "li-4496343215",
+      "title": "Data Scientist",
+      "company": "HP",
+      "location": "Bengaluru",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/comm/jobs/view/4496343215/",
+      "posted": null,
+      "salary": null,
+      "track": "AI",
+      "level": "Not stated",
+      "why": "title has \"Data Scientist\"",
+      "first_seen": "2026-12-02T06:09:02+08:00",
+      "last_seen": "2026-12-02T06:09:02+08:00"
+    },
     {
       "id": "li-4432746388",
       "title": "Data Scientist",
@@ -26,7 +41,7 @@
       "level": "Not stated",
       "why": "title has \"Data Scientist\"",
       "first_seen": "2026-12-01T06:08:47+08:00",
-      "last_seen": "2026-12-01T06:08:47+08:00"
+      "last_seen": "2026-12-02T06:09:02+08:00"
     },
     {
       "id": "li-4495381917",
@@ -41,7 +56,7 @@
       "level": "Senior",
       "why": "title has \"LLM\" and \"GenAI\"",
       "first_seen": "2026-12-01T06:08:47+08:00",
-      "last_seen": "2026-12-01T06:08:47+08:00"
+      "last_seen": "2026-12-02T06:09:02+08:00"
     },
     {
       "id": "li-4480525728",
@@ -56,7 +71,7 @@
       "level": "Not stated",
       "why": "title has \"Innovation\"",
       "first_seen": "2026-12-01T06:08:47+08:00",
-      "last_seen": "2026-12-01T06:08:47+08:00"
+      "last_seen": "2026-12-02T06:09:02+08:00"
     },
     {
       "id": "li-4315116472",
@@ -71,7 +86,7 @@
       "level": "Not stated",
       "why": "title has \"Innovation\"",
       "first_seen": "2026-11-30T06:09:06+08:00",
-      "last_seen": "2026-12-01T06:08:47+08:00"
+      "last_seen": "2026-12-02T06:09:02+08:00"
     },
     {
       "id": "li-4495325784",
@@ -86,7 +101,7 @@
       "level": "Not stated",
       "why": "title has \"Data Scientist\"",
       "first_seen": "2026-11-30T06:09:06+08:00",
-      "last_seen": "2026-12-01T06:08:47+08:00"
+      "last_seen": "2026-12-02T06:09:02+08:00"
     },
     {
       "id": "li-4495574267",
@@ -416,7 +431,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-11T06:15:27+08:00",
-      "last_seen": "2026-12-01T06:08:47+08:00"
+      "last_seen": "2026-12-02T06:09:02+08:00"
     },
     {
       "id": "li-4480524387",
@@ -431,7 +446,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-09T06:08:02+08:00",
-      "last_seen": "2026-12-01T06:08:47+08:00"
+      "last_seen": "2026-12-02T06:09:02+08:00"
     },
     {
       "id": "li-4443961018",
@@ -446,7 +461,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-09T06:08:02+08:00",
-      "last_seen": "2026-12-01T06:08:47+08:00"
+      "last_seen": "2026-12-02T06:09:02+08:00"
     },
     {
       "id": "li-4443949647",
@@ -461,7 +476,7 @@
       "level": "Not stated",
       "why": "title has \"Data Scientist\" and \"AI\"",
       "first_seen": "2026-11-09T06:08:02+08:00",
-      "last_seen": "2026-12-01T06:08:47+08:00"
+      "last_seen": "2026-12-02T06:09:02+08:00"
     },
     {
       "id": "li-4330775726",
