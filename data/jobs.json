@@ -3,7 +3,7 @@
     "title": "AI and Innovation Job Scout",
     "focus": "AI and innovation roles in Singapore for business graduates",
     "schedule": "Every day at 6:07 AM, Singapore time",
-    "updated_at": "2026-12-19T06:11:53+08:00",
+    "updated_at": "2026-12-20T06:11:49+08:00",
     "card": {
       "job": "Find new AI and innovation job posts in Singapore each morning and list them here",
       "trigger": "Schedule: every day at 6:07 AM, Singapore time",
@@ -26,7 +26,7 @@
       "level": "Entry",
       "why": "title has \"Data Scientist\"",
       "first_seen": "2026-12-19T06:11:53+08:00",
-      "last_seen": "2026-12-19T06:11:53+08:00"
+      "last_seen": "2026-12-20T06:11:49+08:00"
     },
     {
       "id": "li-4500575987",
@@ -642,21 +642,6 @@
       "why": "title has \"AI\"",
       "first_seen": "2026-11-04T06:09:08+08:00",
       "last_seen": "2026-11-28T06:08:12+08:00"
-    },
-    {
-      "id": "li-4448409451",
-      "title": "Senior Data Scientist",
-      "company": "Definitive Healthcare",
-      "location": "Bengaluru",
-      "source": "LinkedIn",
-      "url": "https://www.linkedin.com/jobs/view/4448409451/",
-      "posted": null,
-      "salary": null,
-      "track": "AI",
-      "level": "Senior",
-      "why": "title has \"Data Scientist\"",
-      "first_seen": "2026-11-04T06:09:08+08:00",
-      "last_seen": "2026-11-05T06:08:33+08:00"
     },
     {
       "id": "li-4472995916",
