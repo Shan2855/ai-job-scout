@@ -3,7 +3,7 @@
     "title": "AI and Innovation Job Scout",
     "focus": "AI and innovation roles in Singapore for business graduates",
     "schedule": "Every day at 6:07 AM, Singapore time",
-    "updated_at": "2026-12-23T06:11:53+08:00",
+    "updated_at": "2026-12-24T06:11:39+08:00",
     "card": {
       "job": "Find new AI and innovation job posts in Singapore each morning and list them here",
       "trigger": "Schedule: every day at 6:07 AM, Singapore time",
@@ -13,6 +13,21 @@
     }
   },
   "jobs": [
+    {
+      "id": "li-4505192695",
+      "title": "Data Scientist",
+      "company": "HSBC",
+      "location": "Bengaluru",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/comm/jobs/view/4505192695/",
+      "posted": null,
+      "salary": null,
+      "track": "AI",
+      "level": "Not stated",
+      "why": "title has \"Data Scientist\"",
+      "first_seen": "2026-12-24T06:11:39+08:00",
+      "last_seen": "2026-12-24T06:11:39+08:00"
+    },
     {
       "id": "li-4502554149",
       "title": "Senior Data Analyst / Data Scientist – Assurance",
@@ -176,7 +191,7 @@
       "level": "Not stated",
       "why": "title has \"Innovation\"",
       "first_seen": "2026-11-30T06:09:06+08:00",
-      "last_seen": "2026-12-23T06:11:53+08:00"
+      "last_seen": "2026-12-24T06:11:39+08:00"
     },
     {
       "id": "li-4495325784",
@@ -566,22 +581,7 @@
       "level": "Not stated",
       "why": "title has \"Data Scientist\" and \"AI\"",
       "first_seen": "2026-11-09T06:08:02+08:00",
-      "last_seen": "2026-12-23T06:11:53+08:00"
-    },
-    {
-      "id": "li-4330775726",
-      "title": "Junior Associate - Tech & AI (AI focus)",
-      "company": "McKinsey & Company",
-      "location": "Shanghai",
-      "source": "LinkedIn",
-      "url": "https://www.linkedin.com/comm/jobs/view/4330775726/",
-      "posted": null,
-      "salary": null,
-      "track": "AI",
-      "level": "Entry",
-      "why": "title has \"AI\"",
-      "first_seen": "2026-11-08T06:07:55+08:00",
-      "last_seen": "2026-11-09T06:08:02+08:00"
+      "last_seen": "2026-12-24T06:11:39+08:00"
     },
     {
       "id": "li-4479577002",
